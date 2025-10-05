@@ -1,9 +1,9 @@
 VERSION=0.1.0
 LOVE_VERSION=11.5
-NAME=change-me
-ITCH_ACCOUNT=change-me-too
-URL=https://gitlab.com/alexjgriffith/min-love2d-fennel
-AUTHOR="Your Name"
+NAME="Collect, or...?"
+ITCH_ACCOUNT="therealoldfart"
+URL=https://github.com/jballanc/ldjam58
+AUTHOR="Joshua Ballanco"
 DESCRIPTION="Minimal setup for trying out Phil Hagelberg's fennel/love game design process."
 GITHUB_USERNAME := $(shell grep GITHUB_USERNAME credentials.private | cut -d= -f2)
 GITHUB_PAT := $(shell grep GITHUB_PAT credentials.private | cut -d= -f2)

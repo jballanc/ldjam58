@@ -18,4 +18,6 @@ end
 table.insert(package.loaders, make_love_searcher(_G))
 table.insert(fennel["macro-searchers"], make_love_searcher("_COMPILER"))
 
+debug.traceback = fennel.traceback
+
 require("wrap")

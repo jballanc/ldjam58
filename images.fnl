@@ -1,0 +1,10 @@
+{:seed (love.graphics.newImage "assets/images/seed.png")
+ :plant (love.graphics.newImage "assets/images/plant.png")
+ :water (love.graphics.newImage "assets/images/water.png")
+ :puddle (love.graphics.newImage "assets/images/puddle.png")
+ :egg (love.graphics.newImage "assets/images/egg.png")
+ :chicken (love.graphics.newImage "assets/images/chicken.png")
+ :flour (love.graphics.newImage "assets/images/flour.png")
+ :wall (love.graphics.newImage "assets/images/wall.png")
+ :bob (love.graphics.newImage "assets/images/bob.png")
+ :player (love.graphics.newImage "assets/images/player.png")}

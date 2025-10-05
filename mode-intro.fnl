@@ -1,4 +1,4 @@
-(import-macros {: incf} :sample-macros)
+(import-macros {: incf} :macros)
 
 (local countdown-time 30)
 (var counter 0)
@@ -10,22 +10,18 @@
 (local fennel (require :lib.fennel))
 (fn pp [x] (print (fennel.view x)))
 
-{:activate (fn activate [])
- :draw (fn draw [message]
+(fn activate [])
+
+(fn draw []
          (local (w h _flags) (love.window.getMode))
          (love.graphics.printf
-          (: "Love Version: %s.%s.%s"
-             :format  major minor revision) 0 10 w :center)
+          "Collect, or ...?" 0 (- (/ h 3) 15) w :center)
          (love.graphics.printf
-          (: "This window should close in %0.1f seconds"
-             :format (math.max 0 (- countdown-time time)))
+          "Press <space> to start"
           0 (- (/ h 2) 15) w :center))
- :update (fn update [dt set-mode]
-             (if (< counter 65535)
-                 (set counter (+ counter 1))
-                 (set counter 0))
-             (incf time dt)
-             (when (> time countdown-time)
-               (set time 0)
-               (love.event.quit)))
- :keypressed (fn keypressed [key set-mode])}
+
+(fn keypressed [key set-mode]
+               (match key
+                 :space (set-mode :mode-prolog)))
+
+{: activate : draw : keypressed}

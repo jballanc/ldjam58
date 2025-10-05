@@ -27,10 +27,10 @@
   ;; don't want that, just skip that and call mode.draw directly.
   (love.graphics.setCanvas canvas)
   (love.graphics.clear)
-  (love.graphics.setColor 1 1 1)
+  (love.graphics.setColor 100 1 1)
   (safely mode.draw)
   (love.graphics.setCanvas)
-  (love.graphics.setColor 1 1 1)
+  (love.graphics.setColor 100 1 1)
   (love.graphics.draw canvas 0 0 0 scale scale))
 
 (fn love.resize [x y])
